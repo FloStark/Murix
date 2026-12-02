@@ -222,31 +222,17 @@
         </div>
     </section>
 
-    <!-- ==================== MARQUEE ==================== -->
-    <div class="marquee-section">
-        <div class="marquee-track">
-            <div class="marquee-content">
-                <span>Webdesign</span><span class="marquee-dot">✦</span>
-                <span>SEO</span><span class="marquee-dot">✦</span>
-                <span>Microsoft 365</span><span class="marquee-dot">✦</span>
-                <span>Google Ranking</span><span class="marquee-dot">✦</span>
-                <span>Responsive</span><span class="marquee-dot">✦</span>
-                <span>Cloud IT</span><span class="marquee-dot">✦</span>
-                <span>Festpreis</span><span class="marquee-dot">✦</span>
-                <span>Kein Abo-Zwang *</span><span class="marquee-dot">✦</span>
-                <span>Made in Graz</span><span class="marquee-dot">✦</span>
-                <span>Webdesign</span><span class="marquee-dot">✦</span>
-                <span>SEO</span><span class="marquee-dot">✦</span>
-                <span>Microsoft 365</span><span class="marquee-dot">✦</span>
-                <span>Google Ranking</span><span class="marquee-dot">✦</span>
-                <span>Responsive</span><span class="marquee-dot">✦</span>
-                <span>Cloud IT</span><span class="marquee-dot">✦</span>
-                <span>Festpreis</span><span class="marquee-dot">✦</span>
-                <span>Kein Abo-Zwang *</span><span class="marquee-dot">✦</span>
-                <span>Made in Graz</span><span class="marquee-dot">✦</span>
+    <section class="section" aria-labelledby="prasch-title">
+        <div class="container featured-project">
+            <div>
+                <span class="section-tag">Kundenprojekt aus Graz</span>
+                <h2 class="section-title" id="prasch-title">Webdesign für den Malerbetrieb Prasch</h2>
+                <p>Wer seine Fassade streichen lassen möchte, findet auf der Startseite die Malerleistungen. Wer selbst zum Pinsel greift, gelangt direkt zum Farbenfachhandel in der Schörgelgasse.</p>
+                <a href="https://maler-prasch.at/" class="btn btn-outline">Website von Prasch ansehen</a>
             </div>
+            <img src="testimonials/maler-prasch.webp" alt="Startseite von Prasch mit den Einstiegen Malerbetrieb und Farbenhandel" width="1366" height="910" loading="lazy" decoding="async">
         </div>
-    </div>
+    </section>
 
     <!-- ==================== VORTEILE (& LÖSUNG) ==================== -->
     <section class="section hook-section" id="vorteile">
@@ -639,7 +625,7 @@
                         <li class="excluded">Mehrere Unterseiten</li>
                     </ul>
                     <div class="pricing-note">Domain & Hosting ab ca. €5/Monat</div>
-                    <a href="#kontakt" class="btn btn-outline btn-full magnetic">Anfragen</a>
+                    <a href="#kontakt" class="btn btn-outline btn-full magnetic" data-service="onepager">Onepager anfragen</a>
                 </div>
                 <div class="pricing-card popular reveal" data-delay="150">
                     <div class="popular-badge">★ Am beliebtesten</div>
@@ -663,9 +649,9 @@
                     </ul>
                     <div class="pricing-note">Preis abhängig von Seitenanzahl & Umfang. Domain & Hosting ab ca.
                         €5/Monat.</div>
-                    <a href="#kontakt" class="btn btn-primary btn-full magnetic" data-cal-link="murix/30min"
+                    <a href="https://cal.eu/murix/30min" class="btn btn-primary btn-full magnetic" data-cal-link="murix/30min"
                         data-cal-namespace="30min"
-                        data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Jetzt starten</a>
+                        data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Erstgespräch buchen</a>
                 </div>
                 <div class="pricing-card reveal" data-delay="300">
                     <div class="pricing-header">
@@ -688,7 +674,7 @@
                         <li class="excluded">Webdesign</li>
                     </ul>
                     <div class="pricing-note">Umfang abhängig von bestehender Website</div>
-                    <a href="#kontakt" class="btn btn-outline btn-full magnetic">Anfragen</a>
+                    <a href="#kontakt" class="btn btn-outline btn-full magnetic" data-service="seo">SEO-Paket anfragen</a>
                 </div>
             </div>
             <p class="pricing-disclaimer reveal">Alle Preise sind Endpreise. Aufgrund der Kleinunternehmerregelung gemäß § 6 Abs. 1 Z 27 UStG wird keine Umsatzsteuer erhoben. Gerne erstellen wir Ihnen ein individuelles Angebot, das exakt zu Ihren Anforderungen passt.</p>
@@ -777,11 +763,10 @@
                     <div class="cta-orb"></div>
                     <div class="cta-orb"></div>
                 </div>
-                <span class="section-tag">Bereit loszulegen?</span>
-                <h2>Ihre neue Website ist nur<br>ein Gespräch entfernt.</h2>
-                <p>Kostenloses Erstgespräch – unverbindlich und ohne Druck. Lassen Sie uns gemeinsam herausfinden, wie
-                    wir Ihnen helfen können.</p>
-                <a href="#kontakt" class="btn btn-primary btn-lg magnetic" data-cal-link="murix/30min"
+                <img class="contact-portrait" src="testimonials/florian-stark.webp" alt="Florian Stark" width="120" height="120" loading="lazy" decoding="async">
+                <h2>Grüß Sie, ich bin Florian Stark.</h2>
+                <p>Mit mir sprechen Sie im kostenlosen Erstgespräch. Erzählen Sie mir von Ihrem Betrieb und davon, was Ihre Website für Sie leisten soll.</p>
+                <a href="https://cal.eu/murix/30min" class="btn btn-primary btn-lg magnetic" data-cal-link="murix/30min"
                     data-cal-namespace="30min"
                     data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
                     <span>Kostenloses Erstgespräch buchen</span>
@@ -864,7 +849,8 @@
                         <select id="service" name="service">
                             <option value="">Bitte wählen...</option>
                             <option value="webdesign">Webdesign</option>
-                            <option value="seo">SEO</option>
+                            <option value="onepager">Onepager</option>
+                            <option value="seo">SEO-Paket</option>
                             <option value="komplett">Komplett-Paket (Webdesign + SEO)</option>
                             <option value="microsoft365">Microsoft 365 / IT-Dienstleistungen</option>
                             <option value="website-it">Website + IT Komplett</option>

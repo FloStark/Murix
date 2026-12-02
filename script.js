@@ -322,6 +322,12 @@ function initContactForm() {
     const form = document.getElementById('contactForm');
     if (!form) return;
 
+    document.querySelectorAll('a[data-service]').forEach(link => {
+        link.addEventListener('click', () => {
+            form.elements.service.value = link.dataset.service;
+        });
+    });
+
     form.addEventListener('submit', (e) => {
         e.preventDefault();
 
