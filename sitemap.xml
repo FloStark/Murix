@@ -50,7 +50,7 @@
     </url>
     <url>
         <loc>https://murix.at/blog</loc>
-        <lastmod>2026-07-30</lastmod>
+        <lastmod>2026-11-12</lastmod>
         <priority>0.8</priority>
         <changefreq>weekly</changefreq>
     </url>
@@ -91,8 +91,12 @@
         <changefreq>monthly</changefreq>
     </url>
     <url>
+        <loc>https://murix.at/blog/referenzprojekt-handwerker-website</loc>
+        <lastmod>2026-11-12</lastmod>
+    </url>
+    <url>
         <loc>https://murix.at/webdesign-handwerker</loc>
-        <lastmod>2026-07-17</lastmod>
+        <lastmod>2026-11-12</lastmod>
         <priority>0.7</priority>
         <changefreq>monthly</changefreq>
     </url>
